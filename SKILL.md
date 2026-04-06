@@ -1,5 +1,5 @@
 ---
-name: claude-code-executor
+name: kapilot-claude
 description: 'Execute coding tasks via Claude Code CLI using Max subscription. Batch execution of numbered tasks from a task file. Supports local mode (--print) and cloud mode (--remote). Use when: (1) executing a batch of coding tasks from a plan, (2) scaling work across cloud sessions, (3) generating PRs automatically, (4) parallel task execution. NOT for: simple one-off fixes, non-coding work, or when Kapilot subagents suffice. Requires: Claude Code CLI authenticated with Max subscription.'
 metadata:
   {
